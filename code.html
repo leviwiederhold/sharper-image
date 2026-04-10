@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Sharper Image Window Tinting | Precision Automotive Film</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-error-container": "#ffdad6",
+                        "on-tertiary": "#2f3131",
+                        "error": "#ffb4ab",
+                        "primary-fixed": "#fcecb8",
+                        "primary-container": "#d4af37",
+                        "secondary-fixed-dim": "#c2c7cd",
+                        "surface-container-lowest": "#0e0e0f",
+                        "on-secondary": "#2c3136",
+                        "tertiary": "#c6c6c7",
+                        "tertiary-fixed-dim": "#c6c6c7",
+                        "on-tertiary-fixed-variant": "#454747",
+                        "outline-variant": "#4d4635",
+                        "inverse-surface": "#e5e2e3",
+                        "on-primary-fixed-variant": "#3c2f00",
+                        "surface-container-low": "#1c1b1c",
+                        "surface-tint": "#f2ca50",
+                        "surface-bright": "#3a393a",
+                        "on-surface": "#e5e2e3",
+                        "surface-container": "#201f20",
+                        "on-primary-container": "#1d1700",
+                        "secondary": "#c2c7cd",
+                        "secondary-fixed": "#dee3e9",
+                        "inverse-on-surface": "#313031",
+                        "tertiary-container": "#6e6f6f",
+                        "surface-container-high": "#2a2a2b",
+                        "error-container": "#93000a",
+                        "on-primary-fixed": "#251d00",
+                        "on-primary": "#3c2f00",
+                        "on-surface-variant": "#c8c6c5",
+                        "on-secondary-container": "#b1b5bc",
+                        "surface-variant": "#353436",
+                        "primary-fixed-dim": "#f2ca50",
+                        "on-error": "#690005",
+                        "on-tertiary-container": "#f3f3f3",
+                        "on-background": "#e5e2e3",
+                        "secondary-container": "#42474d",
+                        "primary": "#f2ca50",
+                        "surface-container-highest": "#353436",
+                        "surface-dim": "#131314",
+                        "on-secondary-fixed": "#171c21",
+                        "background": "#131314",
+                        "inverse-primary": "#d4af37",
+                        "on-secondary-fixed-variant": "#42474d",
+                        "tertiary-fixed": "#e2e2e2",
+                        "on-tertiary-fixed": "#1a1c1c",
+                        "outline": "#8c90a2",
+                        "surface": "#131314"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0px",
+                        "lg": "0px",
+                        "xl": "0px",
+                        "full": "9999px"
+                    },
+                    "fontFamily": {
+                        "headline": ["Space Grotesk"],
+                        "body": ["Inter"],
+                        "label": ["Inter"]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #131314;
+            color: #e5e2e3;
+            font-family: 'Inter', sans-serif;
+        }
+        .precision-shadow {
+            box-shadow: 0 32px 64px -12px rgba(242, 202, 80, 0.06);
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #f2ca50 0%, #d4af37 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .bg-glass {
+            background: rgba(53, 52, 54, 0.6);
+            backdrop-filter: blur(20px);
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+    </style>
+</head>
+<body class="selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#131313]/60 backdrop-blur-md flex justify-between items-center px-8 py-4 max-w-full mx-auto shadow-2xl shadow-black/50">
+<div class="text-2xl font-bold tracking-widest text-[#f2ca50] font-['Space_Grotesk'] uppercase">SHARPER IMAGE</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-[#f2ca50] border-b-2 border-[#f2ca50] pb-1 font-['Space_Grotesk'] tracking-tighter uppercase font-bold text-sm" href="#services">Services</a>
+<a class="text-[#c8c6c5] hover:text-white transition-colors font-['Space_Grotesk'] tracking-tighter uppercase font-bold text-sm" href="#gallery">Gallery</a>
+<a class="text-[#c8c6c5] hover:text-white transition-colors font-['Space_Grotesk'] tracking-tighter uppercase font-bold text-sm" href="#process">Technology</a>
+<a class="text-[#c8c6c5] hover:text-white transition-colors font-['Space_Grotesk'] tracking-tighter uppercase font-bold text-sm" href="#reviews">Reviews</a>
+</div>
+<div class="flex items-center gap-4">
+<a class="hidden lg:block text-[#f2ca50] font-bold font-['Space_Grotesk'] tracking-tighter" href="tel:5026484854">(502) 648-4854</a>
+<button class="bg-[#f2ca50] text-[#3c2f00] px-6 py-2 font-['Space_Grotesk'] tracking-tighter uppercase font-bold hover:bg-[#d4af37] transition-all duration-300 scale-100 active:scale-90">BOOK NOW</button>
+</div>
+</nav>
+<!-- Hero Section -->
+<header class="relative h-screen min-h-[700px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover opacity-40" data-alt="close-up profile of a black luxury sports car with deep dark tinted windows parked in a modern minimalist garage with dramatic gold accent lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAa2pkjQe9q_sKlQpvzdiCrLCI21XEBG_AuqfSPlJib4GPIwck3ntOxAK2hqfKpayjrwyljjTQBg8nZXwOKU8Binif4eHv_LsVrfCFlc1DcUCTziCETopva02Ogu_wwgDXAvdA5iLxtaD7j9R3998Cw9gWKcDir4PjwXsC-_Bp3WZXc9RQYshUO8WrqzW1JiuBy8OgTrXYBLAfM3MLjvxego2sTppOFGfsLi2hHKrE2BHFJzPXkTvcsetROAphdMJmSS1yJvj4GbA"/>
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-transparent"></div>
+</div>
+<div class="container mx-auto px-8 relative z-10">
+<div class="max-w-3xl">
+<span class="text-primary font-['Space_Grotesk'] tracking-[0.3em] uppercase text-sm font-bold mb-4 block">Precision Engineered</span>
+<h1 class="text-6xl md:text-8xl font-black font-headline tracking-tighter leading-[0.9] mb-6 uppercase text-on-surface">
+                Precision Window Tinting That Makes Your Ride Look <span class="text-gradient">SHARP</span>
+</h1>
+<p class="text-xl md:text-2xl text-on-surface-variant font-light mb-10 max-w-2xl leading-relaxed">
+                25+ Years Experience • Lifetime Warranty • Professional-Grade Films. Engineered for excellence in Jeffersonville.
+            </p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-primary text-on-primary px-10 py-5 font-bold tracking-tighter uppercase text-lg transition-all hover:brightness-110 active:scale-95">Get a Free Quote</button>
+<button class="border border-outline-variant text-white px-10 py-5 font-bold tracking-tighter uppercase text-lg hover:bg-white hover:text-background transition-all">Call (502) 648-4854</button>
+</div>
+</div>
+</div>
+</header>
+<!-- Trust Section -->
+<section class="bg-surface-container-low py-12 border-y border-outline-variant/10">
+<div class="container mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 items-center">
+<div class="flex flex-col gap-1">
+<div class="flex text-[#f2ca50]">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<p class="font-bold tracking-tighter uppercase text-sm">5.0 Star Google Rating</p>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-4xl">verified</span>
+<div>
+<p class="font-bold uppercase tracking-tighter text-sm">25+ Years</p>
+<p class="text-xs text-on-surface-variant">Industry Excellence</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-4xl">shield</span>
+<div>
+<p class="font-bold uppercase tracking-tighter text-sm">Lifetime Warranty</p>
+<p class="text-xs text-on-surface-variant">Guaranteed Protection</p>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-4xl">high_quality</span>
+<div>
+<p class="font-bold uppercase tracking-tighter text-sm">Pro-Grade Films</p>
+<p class="text-xs text-on-surface-variant">Ceramic Technology</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="py-24 bg-surface" id="services">
+<div class="container mx-auto px-8">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div class="max-w-2xl">
+<span class="text-primary font-['Space_Grotesk'] tracking-[0.3em] uppercase text-xs font-bold mb-4 block">Our Expertise</span>
+<h2 class="text-5xl font-black tracking-tighter uppercase font-headline">Precision Film <span class="text-on-surface-variant">Solutions</span></h2>
+</div>
+<p class="text-on-surface-variant max-w-sm border-l-2 border-primary pl-6">
+                We specialize in high-performance window films that enhance aesthetics, increase privacy, and block harmful UV rays.
+            </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-px bg-outline-variant/20">
+<!-- Service Card 1 -->
+<div class="bg-surface-container p-10 group hover:bg-surface-container-high transition-all duration-300">
+<span class="material-symbols-outlined text-primary text-5xl mb-8 group-hover:scale-110 transition-transform">directions_car</span>
+<h3 class="text-2xl font-bold tracking-tighter uppercase mb-4 font-headline">Automotive</h3>
+<p class="text-on-surface-variant mb-8 text-sm leading-relaxed">Advanced ceramic and carbon films for heat rejection and crystal-clear visibility.</p>
+<a class="inline-flex items-center gap-2 text-primary uppercase font-bold tracking-tighter text-xs group-hover:gap-4 transition-all" href="#">Explore Service <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+<!-- Service Card 2 -->
+<div class="bg-surface-container p-10 group hover:bg-surface-container-high transition-all duration-300">
+<span class="material-symbols-outlined text-primary text-5xl mb-8 group-hover:scale-110 transition-transform">home</span>
+<h3 class="text-2xl font-bold tracking-tighter uppercase mb-4 font-headline">Residential</h3>
+<p class="text-on-surface-variant mb-8 text-sm leading-relaxed">Protect your home's interior from fading while reducing energy costs significantly.</p>
+<a class="inline-flex items-center gap-2 text-primary uppercase font-bold tracking-tighter text-xs group-hover:gap-4 transition-all" href="#">Explore Service <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+<!-- Service Card 3 -->
+<div class="bg-surface-container p-10 group hover:bg-surface-container-high transition-all duration-300">
+<span class="material-symbols-outlined text-primary text-5xl mb-8 group-hover:scale-110 transition-transform">corporate_fare</span>
+<h3 class="text-2xl font-bold tracking-tighter uppercase mb-4 font-headline">Commercial</h3>
+<p class="text-on-surface-variant mb-8 text-sm leading-relaxed">Security films and heat control for businesses looking to optimize their environment.</p>
+<a class="inline-flex items-center gap-2 text-primary uppercase font-bold tracking-tighter text-xs group-hover:gap-4 transition-all" href="#">Explore Service <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+<!-- Service Card 4 -->
+<div class="bg-surface-container p-10 group hover:bg-surface-container-high transition-all duration-300">
+<span class="material-symbols-outlined text-primary text-5xl mb-8 group-hover:scale-110 transition-transform">layers</span>
+<h3 class="text-2xl font-bold tracking-tighter uppercase mb-4 font-headline">Vinyl Wraps</h3>
+<p class="text-on-surface-variant mb-8 text-sm leading-relaxed">Complete color changes and accent wraps using premium vinyl for a custom finish.</p>
+<a class="inline-flex items-center gap-2 text-primary uppercase font-bold tracking-tighter text-xs group-hover:gap-4 transition-all" href="#">Explore Service <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us (Asymmetric Layout) -->
+<section class="py-24 bg-surface-container-low overflow-hidden">
+<div class="container mx-auto px-8">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div class="relative">
+<div class="absolute -top-10 -left-10 w-40 h-40 bg-primary/10 -z-10"></div>
+<img class="w-full h-[600px] object-cover border-l-4 border-primary" data-alt="close-up of a professional technician's hands carefully applying window film to a vehicle window using a specialized squeegee tool with focused precision" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAFMWW0PtjL6XdJy4YfWwDiLr-IhXUfivMyo3l88ci9P0iRwAyjPcyxkksJlxyDRTOxk0jOIbD1AageSUtibWNgPOnnvW6RdtaP0zlNPFRTmJ6BxZjjc73583ebXZgtaRkFUBZaQm75kXrrkWwxi_ZbtRquW0TwBByLDlZTvvRm9HOYTglBGolbHg0vXI3k8i-NQ9Ofoxh21dOXinNqFCk0Cog1UdDv7STOG9kW9x-68tMRrPi8ZsBmpKorvTOrPXP_xuNrgtoIdA"/>
+<div class="absolute bottom-10 -right-10 bg-primary p-8 hidden md:block">
+<p class="text-on-primary font-black text-6xl font-headline tracking-tighter">25+</p>
+<p class="text-on-primary font-bold uppercase tracking-widest text-xs">Years Experience</p>
+</div>
+</div>
+<div>
+<h2 class="text-5xl font-black tracking-tighter uppercase font-headline mb-12 leading-tight">Mastery in Every <span class="text-gradient">CUT</span></h2>
+<ul class="space-y-8">
+<li class="flex gap-6">
+<span class="w-12 h-12 flex-shrink-0 bg-surface-container border border-outline-variant/30 flex items-center justify-center text-primary font-bold">01</span>
+<div>
+<h4 class="font-bold uppercase tracking-tighter mb-2">Laser-Precision Cutting</h4>
+<p class="text-on-surface-variant text-sm">We use advanced computer-cut patterns for a factory-perfect fit every time. No gaps, no bubbles.</p>
+</div>
+</li>
+<li class="flex gap-6">
+<span class="w-12 h-12 flex-shrink-0 bg-surface-container border border-outline-variant/30 flex items-center justify-center text-primary font-bold">02</span>
+<div>
+<h4 class="font-bold uppercase tracking-tighter mb-2">Elite Material Selection</h4>
+<p class="text-on-surface-variant text-sm">Only the highest-grade ceramic and multi-layer films that never turn purple or peel.</p>
+</div>
+</li>
+<li class="flex gap-6">
+<span class="w-12 h-12 flex-shrink-0 bg-surface-container border border-outline-variant/30 flex items-center justify-center text-primary font-bold">03</span>
+<div>
+<h4 class="font-bold uppercase tracking-tighter mb-2">The Local Standard</h4>
+<p class="text-on-surface-variant text-sm">Proudly serving Jeffersonville and the Kentuckiana area for over two decades with unrivaled trust.</p>
+</div>
+</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<!-- Gallery Section -->
+<section class="py-24 bg-surface" id="gallery">
+<div class="container mx-auto px-8">
+<div class="mb-16 text-center max-w-3xl mx-auto">
+<h2 class="text-5xl font-black tracking-tighter uppercase font-headline mb-4">Precision Gallery</h2>
+<p class="text-on-surface-variant">Real results for real clients. View our latest premium installations.</p>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="col-span-2 row-span-2">
+<img class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-500 cursor-pointer" data-alt="low-angle cinematic shot of a luxury sedan with dark ceramic window tint reflecting an urban skyline at dusk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAT5xhMZt3ZEo630EdN3gzLmbBGOJ5MNKzMompUagx7C8WqD942DDRrwZighgSQhXue8u7n0UhpN03wUjV3omNzf3Ru3ORYwZZCSwwwSXRjZH-NNsxxTGpt4BEr_2pmTy9ByDUwgjnsXUMzg4V3FgoUo53v8zSe336QTCdtSamliq6ML9hAKWKal8_ebXUJOYxg1RdZjtQ2MgQAjmW_fQHGeCvuoUO44X8zwMY4cu4u25ACUggI7_gTLfY5a2RZ32unVLOP6lu3-w"/>
+</div>
+<div class="col-span-1">
+<img class="w-full h-64 object-cover grayscale hover:grayscale-0 transition-all duration-500 cursor-pointer" data-alt="interior view from a tinted vehicle showing the clear high-definition visibility through the ceramic film against a bright sunny road" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDrMBYzAt0HA4X4c55BbtfZkIVWL5_rFO91pxR0wYdjS1JMXa0NAKbiYlNxVRt2xlEy05J7Dz1xiCt6z9RHlsf5h9O_8ryRObZyeQ8kmZcRomvDswEBRtDSARid-8JDacza0FEqV-fMi6S5fxbD5cKL5hjUXi5JWHrd3AHr9d7FvmcESQ4pJKpBOziKbwHmVOtTrGZskzSfVf6poR6q0ln2UpaE-9_UBdUabla1Uz1eS_3nrUtotCVeVOKR7kL1gx3_JuPGApehFg"/>
+</div>
+<div class="col-span-1">
+<img class="w-full h-64 object-cover grayscale hover:grayscale-0 transition-all duration-500 cursor-pointer" data-alt="close-up of a luxury SUV rear window with 5% limo tint and a perfectly finished edge" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-9J-lhOuS7ZnSY6o2DDSdKWiQjwfI-T-nwT2A_E2I3pssv2L0euX2A1eEQUy_khcKNdy5oxLMqU-j64XerohKxUbs8_oQkdK_t-Ro03vMwa8dKvERWg0Su5RdxXzQ_QwBARMPNVyOUxLV8BkY-ihkdkWDUjRyaLPNBChmNyAZQKYP63kpjY6lfVdoInK3_yQwRVL2_cIdvZdII331gubfXUQjiIg_nwuwlt_R68BjFBtjjB06lJ7zpBZU7Rx0j2jgmjjX8TPS6w"/>
+</div>
+<div class="col-span-2">
+<img class="w-full h-80 object-cover grayscale hover:grayscale-0 transition-all duration-500 cursor-pointer" data-alt="three high-end sports cars parked in a row showcasing different levels of premium window tinting under studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBe_QzilM-gQCfPSPbxSL42SZpXL-YPB4Pmnr2FTpk8gZgRjEYumDr03xkfRgmwrccO5yBMARbX0ELwrKfAszFepVH-oBrneSfWf8R6kwWP3sh-dt3Q6VvCeZlbwdihpLjS8tv_w4Chc60fPKYupaYi65_aSd5aPTAVom8uOgKp9k-_uBujvqa21prT4SSl7VxTwHbFVN5SmOXgqT0EhNNWT_l7ayqpV3Jc6xuy8eg8OCjSG9iNv4iYz4ncPATqq-o7H7YH9yWXog"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Process Section -->
+<section class="py-24 bg-surface-container" id="process">
+<div class="container mx-auto px-8">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-12">
+<div class="relative text-center p-8">
+<div class="text-8xl font-black text-outline-variant/20 absolute top-0 left-1/2 -translate-x-1/2">01</div>
+<div class="relative z-10 pt-12">
+<h4 class="text-2xl font-bold uppercase tracking-tighter mb-4 font-headline">Request Quote</h4>
+<p class="text-on-surface-variant text-sm">Tell us your vehicle make and model for an instant, transparent price estimate.</p>
+</div>
+</div>
+<div class="relative text-center p-8 border-x border-outline-variant/20">
+<div class="text-8xl font-black text-outline-variant/20 absolute top-0 left-1/2 -translate-x-1/2">02</div>
+<div class="relative z-10 pt-12">
+<h4 class="text-2xl font-bold uppercase tracking-tighter mb-4 font-headline">Schedule</h4>
+<p class="text-on-surface-variant text-sm">Pick a time that works for you. Our precision application takes about 2-4 hours.</p>
+</div>
+</div>
+<div class="relative text-center p-8">
+<div class="text-8xl font-black text-outline-variant/20 absolute top-0 left-1/2 -translate-x-1/2">03</div>
+<div class="relative z-10 pt-12">
+<h4 class="text-2xl font-bold uppercase tracking-tighter mb-4 font-headline">Drive Away Sharp</h4>
+<p class="text-on-surface-variant text-sm">Inspect the finish, receive your warranty papers, and enjoy your upgraded ride.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="py-24 bg-surface" id="contact">
+<div class="container mx-auto px-8">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-20">
+<div>
+<h2 class="text-5xl font-black tracking-tighter uppercase font-headline mb-8">Let's Get <span class="text-primary">STARTED</span></h2>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<input class="bg-surface-container-lowest border-0 border-b border-outline-variant focus:ring-0 focus:border-primary text-white p-4 uppercase tracking-tighter font-bold" placeholder="FULL NAME" type="text"/>
+<input class="bg-surface-container-lowest border-0 border-b border-outline-variant focus:ring-0 focus:border-primary text-white p-4 uppercase tracking-tighter font-bold" placeholder="EMAIL ADDRESS" type="email"/>
+</div>
+<input class="w-full bg-surface-container-lowest border-0 border-b border-outline-variant focus:ring-0 focus:border-primary text-white p-4 uppercase tracking-tighter font-bold" placeholder="VEHICLE YEAR / MAKE / MODEL" type="text"/>
+<textarea class="w-full bg-surface-container-lowest border-0 border-b border-outline-variant focus:ring-0 focus:border-primary text-white p-4 uppercase tracking-tighter font-bold" placeholder="MESSAGE / SERVICE INTEREST" rows="4"></textarea>
+<button class="w-full bg-primary text-on-primary py-5 font-black uppercase tracking-tighter hover:brightness-110 transition-all">Submit Quote Request</button>
+</form>
+<div class="mt-16 grid grid-cols-1 md:grid-cols-2 gap-12">
+<div>
+<h5 class="text-primary font-bold uppercase tracking-tighter text-xs mb-4">LOCATION</h5>
+<p class="text-on-surface font-bold">1515 Mitchell Ave</p>
+<p class="text-on-surface-variant">Jeffersonville, IN 47130</p>
+</div>
+<div>
+<h5 class="text-primary font-bold uppercase tracking-tighter text-xs mb-4">HOURS</h5>
+<p class="text-on-surface-variant uppercase text-sm">Mon-Fri: 9AM - 6PM</p>
+<p class="text-on-surface-variant uppercase text-sm">Sat: 10AM - 3PM</p>
+</div>
+</div>
+</div>
+<div class="h-full min-h-[500px] bg-surface-container relative">
+<img class="w-full h-full object-cover grayscale opacity-60" data-alt="a stylized dark-themed map showing the Jeffersonville Indiana area with a pinpoint on Mitchell Avenue" data-location="Jeffersonville, Indiana" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJD9cH1-1ni_KbF45e0vZUz-zpk-TvJooGTdzE_umSHS_dBIKAxPz3YmAY5pMr-mQby0FdlL8-jjsgmz5Na3tO4F070E9iQ19YsW3mXE2c18wxf9aVAwUcISaFIdc52uspwdcQ3UM8xWdFu4kICndIAY_-BD18zSHmC5bswHXzEro6dvyj9FKRXGNJLltsf2EIEL_NXwIb-1YanYJ6j1kDGDGTs4SUL_cqWqREXU9pi6DnaarlSpmMkTZp0Wv_DwxqfeaS7XNNZA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background to-transparent"></div>
+<div class="absolute bottom-10 left-10 right-10 bg-glass p-8 border-l-4 border-primary">
+<p class="font-bold uppercase tracking-tighter mb-2 text-white">Visit our shop</p>
+<p class="text-on-surface-variant text-sm mb-6">Experience the difference of professional grade film application in person.</p>
+<a class="text-primary font-bold uppercase tracking-tighter text-sm flex items-center gap-2" href="https://maps.google.com" target="_blank">Open In Maps <span class="material-symbols-outlined text-sm">open_in_new</span></a>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-[#0e0e0e] border-t border-[#4d4635]/15 w-full">
+<div class="flex flex-col md:flex-row justify-between items-start px-12 py-16 w-full gap-12">
+<div>
+<div class="text-lg font-bold text-[#d4af37] font-['Space_Grotesk'] uppercase mb-8">SHARPER IMAGE</div>
+<p class="text-[#c8c6c5] font-['Inter'] text-sm tracking-wide leading-relaxed max-w-xs">
+                Leading the industry in premium window film technology and precision automotive enhancements for over 25 years.
+            </p>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="text-[#f2ca50] font-['Inter'] text-sm tracking-wide uppercase mb-4">Quick Navigation</h5>
+<a class="text-[#c8c6c5] hover:text-[#f2ca50] transition-colors font-['Inter'] text-sm tracking-wide uppercase" href="#">Privacy Policy</a>
+<a class="text-[#c8c6c5] hover:text-[#f2ca50] transition-colors font-['Inter'] text-sm tracking-wide uppercase" href="#">Terms of Service</a>
+<a class="text-[#c8c6c5] hover:text-[#f2ca50] transition-colors font-['Inter'] text-sm tracking-wide uppercase" href="#">Warranty Information</a>
+<a class="text-[#c8c6c5] hover:text-[#f2ca50] transition-colors font-['Inter'] text-sm tracking-wide uppercase" href="#">Contact Us</a>
+</div>
+<div class="flex flex-col gap-4">
+<h5 class="text-[#f2ca50] font-['Inter'] text-sm tracking-wide uppercase mb-4">Contact Info</h5>
+<p class="text-white font-['Inter'] text-sm tracking-wide">(502) 648-4854</p>
+<p class="text-[#c8c6c5] font-['Inter'] text-sm tracking-wide">1515 Mitchell Ave, Jeffersonville, IN</p>
+<div class="flex gap-6 mt-4">
+<a class="text-[#c8c6c5] hover:text-[#f2ca50] transition-colors opacity-80 hover:opacity-100" href="#"><span class="material-symbols-outlined">social_leaderboard</span></a>
+<a class="text-[#c8c6c5] hover:text-[#f2ca50] transition-colors opacity-80 hover:opacity-100" href="#"><span class="material-symbols-outlined">photo_camera</span></a>
+</div>
+</div>
+</div>
+<div class="px-12 py-8 bg-[#0a0a0a] text-center border-t border-[#4d4635]/10">
+<p class="text-[#c8c6c5] font-['Inter'] text-[10px] tracking-widest uppercase opacity-50">© 2024 AURA PRECISION TINTING. ALL RIGHTS RESERVED.</p>
+</div>
+</footer>
+</body></html>
